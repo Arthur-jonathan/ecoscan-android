@@ -11,6 +11,9 @@
   </p>
 
   <p>
+    <a href="https://github.com/Arthur-jonathan/ecoscan-android/releases/download/v1.0.0/EcoScan-v1.0.apk">
+      <img src="https://img.shields.io/badge/%E2%AC%87_Baixar_APK_Android_(v1.0)-38bdf8?style=for-the-badge&logo=android&logoColor=09131f" alt="Baixar APK EcoScan" />
+    </a>
     <a href="https://arthur-jonathan.github.io/demos/ecoscan.html">
       <img src="https://img.shields.io/badge/Testar_Scanner_no_Navegador-131a29?style=for-the-badge&logo=googlechrome&logoColor=c1f17b" alt="Demo EcoScan" />
     </a>
@@ -43,7 +46,13 @@ app/src/main/java/br/fatecgru/ecoscan/
     └── AvaliadorCategoria.java    # Motor de classificação nutricional, ambiental e greenwashing
 ```
 
-## Como Executar
+## Instalar Direto no Celular Android (`.APK`)
+
+1. Baixe o aplicativo oficial assinado **[EcoScan-v1.0.apk](https://github.com/Arthur-jonathan/ecoscan-android/releases/download/v1.0.0/EcoScan-v1.0.apk)** na aba **[Releases](https://github.com/Arthur-jonathan/ecoscan-android/releases/tag/v1.0.0)**.
+2. Toque no arquivo baixado no seu smartphone Android (7.0+) e confirme em **Instalar** (caso o Play Protect exiba aviso de desenvolvedor independente fora da Play Store, selecione *Mais detalhes → Instalar assim mesmo*).
+3. Escaneie códigos de barras reais com a câmera do aparelho para consultar a **OpenFoodFacts API** e salvar diagnósticos no **SQLite**.
+
+## Como Executar pelo Android Studio
 
 1. Clone o repositório e abra no **Android Studio**:
    ```bash
